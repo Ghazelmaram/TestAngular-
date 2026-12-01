@@ -1,27 +1,15 @@
-﻿import { Component, signal } from '@angular/core';
+import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 
 import { Header } from './components/header/header';
 import { MenuNavigation } from './components/menu-navigation/menu-navigation';
-import { ProfilUtilisateur } from './components/profil-utilisateur/profil-utilisateur';
-import { ListeAmis } from './components/liste-amis/liste-amis';
-import { ConferenceList } from './components/conference-list/conference-list';
-import { Notifications } from './components/notifications/notifications';
 import { Footer } from './components/footer/footer';
-
 
 @Component({
   selector: 'app-root',
-  imports: [
-    RouterOutlet,
-    Header,
-    MenuNavigation,
-    ProfilUtilisateur,
-    ListeAmis,
-    ConferenceList,
-    Notifications,
-    Footer
-  ],
+  // Les pages (profil, amis, notifications...) ne sont plus importées ici :
+  // c'est le routeur (app.routes.ts) qui les affiche dans <router-outlet>.
+  imports: [RouterOutlet, Header, MenuNavigation, Footer],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

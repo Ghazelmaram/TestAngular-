@@ -18,3 +18,8 @@
 .navbar a:hover {
   background: #eaf2fb;
 }
+/* Lien de la page actuellement affichée */
+.navbar a.active {
+  background: #173b67;
+  color: white;
+}
